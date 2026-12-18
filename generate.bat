@@ -13,7 +13,7 @@ cd generated-vs
 
 REM 2. Run CMake (Visual Studio 2022, x64)
 echo [INFO] Generating Visual Studio solution...
-cmake .. -G "Visual Studio 17 2022" -A x64
+cmake .. -G "Visual Studio 18 2026" -A x64
 
 if errorlevel 1 (
     echo [ERROR] CMake configuration failed!
